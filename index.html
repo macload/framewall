@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FrameWall : ton écran devient une galerie</title>
+<meta name="description" content="Des widgets Android en forme de tableaux : tes photos, des œuvres d’art, l’heure, la météo ou ton agenda, encadrés sur ton écran d’accueil et de verrouillage.">
+<meta name="theme-color" content="#40316f">
+<meta property="og:title" content="FrameWall : ton écran devient une galerie">
+<meta property="og:description" content="Des widgets Android en forme de tableaux : tes photos, des œuvres d’art, l’heure, la météo ou ton agenda, encadrés sur ton écran d’accueil et de verrouillage.">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/icone.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><nav class="in" aria-label="Menu">
+<a class="logo" href="./"><img src="img/icone.png" alt="">FrameWall</a>
+<a href="./#cadres">Cadres</a><a href="./#espaces">Espaces</a><a href="./#oeuvres">Œuvres</a><a href="confidentialite.html">Confidentialité</a>
+</nav></header>
+<main>
+<section class="hero"><div class="in">
+<div class="txt">
+<h1>Ton écran devient une galerie</h1>
+<p>FrameWall accroche des cadres sur ton téléphone Android. Dedans : tes photos, des chefs-d’œuvre, l’heure, la météo ou ton agenda.</p>
+<span class="bouton">Bientôt sur Google Play</span>
+<div class="choix"><span id="lab">Change d’espace, le mur change aussi :</span><div role="group" aria-labelledby="lab">
+<button type="button" data-e="maison" aria-pressed="true"><img src="img/espace-home.webp" alt="">Maison</button>
+<button type="button" data-e="travail" aria-pressed="false"><img src="img/espace-work.webp" alt="">Travail</button>
+<button type="button" data-e="soir" aria-pressed="false"><img src="img/espace-night.webp" alt="">Soir</button>
+</div></div>
+</div>
+<div class="mur">
+<div class="toile t1"><img src="img/perle.webp" alt="La Jeune Fille à la perle, Vermeer"></div>
+<div class="toile t2"><img src="img/soleil.webp" alt="Impression, soleil levant, Monet"></div>
+<div class="tel" id="tel" data-e="maison" role="img" aria-label="Exemple d’écran d’accueil avec des cadres FrameWall">
+<div class="ecran maison" style="background-image:url(img/mur-blanc.webp)">
+<div class="cadre" style="height:158px"><div><img src="img/balancoire.webp" alt=""><img src="img/ombrelle.webp" alt=""><img src="img/soeurs.webp" alt=""></div></div>
+<div class="ruche"><div><span class="hexa"><i><img src="img/canotiers.webp" alt=""></i></span><span class="hexa"><i><img src="img/ballet.webp" alt=""></i></span></div><div><span class="hexa"><i><img src="img/fenaison.webp" alt=""></i></span><span class="hexa"><i><img src="img/berceau.webp" alt=""></i></span><span class="hexa"><i><img src="img/regates.webp" alt=""></i></span></div><div><span class="hexa"><i><img src="img/ete.webp" alt=""></i></span><span class="hexa"><i><img src="img/jardin.webp" alt=""></i></span></div></div>
+</div>
+<div class="ecran travail" style="background-image:url(img/mur-sauge.webp)">
+<div class="cadre bois" style="height:178px"><div><img src="img/pont.webp" alt=""><img src="img/vague.webp" alt=""></div></div>
+<div class="cadre bois"><div class="info" style="display:block"><b>Lundi 12 octobre</b><ul><li>Réunion d’équipe<br>9:30 à 10:30</li><li>Déjeuner avec Camille<br>12:30</li></ul></div></div>
+<div class="cadre bois" style="height:150px"><div><img src="img/averse.webp" alt=""><img src="img/kandinsky.webp" alt=""></div></div>
+</div>
+<div class="ecran soir" style="background-image:url(img/mur-nuit.webp)">
+<div class="heure">21:40<small>lundi 12 octobre</small></div>
+<div class="cadre dore" style="height:206px"><div><img src="img/nuit.webp" alt=""></div></div>
+<div class="cadre dore" style="height:188px"><div><img src="img/cafe.webp" alt=""><img src="img/baiser.webp" alt=""></div></div>
+</div>
+</div></div>
+</div></section>
+
+<section class="band" id="cadres"><div class="in">
+<div class="tete"><h2>Un cadre, et ce que tu veux dedans</h2><p>Bois, métal, laqué ou cartoon, avec ou sans passe-partout, rectangle, rond ou hexagone. Chaque case du cadre a son propre contenu.</p></div>
+<div class="contenu"><div><h3>Photos</h3><p>Les tiennes ou des œuvres d’art, recadrées, légendées, qui changent à ton rythme.</p></div><div><h3>Heure et date</h3><p>Avec la prochaine alarme si tu veux. Police, couleur et taille au choix.</p></div><div><h3>Météo</h3><p>Maintenant, les prochaines heures ou les prochains jours.</p></div><div><h3>Agenda</h3><p>Tes rendez-vous, dans une liste qui défile.</p></div><div><h3>Contacts</h3><p>Un portrait à toucher pour appeler ou écrire.</p></div><div><h3>Applis</h3><p>Une icône dans son cadre, même avec ton pack d’icônes.</p></div><div><h3>Texte</h3><p>Un mot, une citation, ou le nom de l’espace actif.</p></div><div><h3>Quatre widgets</h3><p>Multi format, triptyque, nid d’abeille et pêle-mêle.</p></div></div>
+</div></section>
+
+<section class="band lilas" id="espaces"><div class="in deux">
+<div><h2>Un mur pour chaque moment</h2><p>Crée des espaces : Maison, Travail, Vacances… Chacun a ses fonds d’écran et peut avoir ses propres cadres. Un changement d’espace, et tout l’écran suit.</p></div>
+<ul class="quand">
+<li><h3>En arrivant quelque part</h3><p>L’espace change quand le téléphone se connecte au Wi-Fi que tu as choisi.</p></li>
+<li><h3>À certaines heures</h3><p>Le travail en semaine de 9 h à 18 h, la maison le reste du temps.</p></li>
+<li><h3>D’un geste</h3><p>En touchant un cadre, ou par un appui long sur l’icône de l’appli.</p></li>
+<li><h3>Avec tes automatisations</h3><p>Tasker et MacroDroid peuvent aussi changer d’espace.</p></li>
+</ul>
+</div></section>
+
+<section class="band sombre" id="oeuvres"><div class="in">
+<div class="tete"><h2>Plus de 300 œuvres à accrocher</h2><p>Quatorze packs d’œuvres du domaine public, à télécharger dans l’appli. S’y ajoutent des images et des murs générés par IA, toujours signalés comme tels.</p></div>
+<div class="salon"><figure><div><img loading="lazy" src="img/perle.webp" alt=""></div><figcaption>Maîtres hollandais</figcaption></figure><figure><div><img loading="lazy" src="img/vague.webp" alt=""></div><figcaption>Estampes japonaises</figcaption></figure><figure><div><img loading="lazy" src="img/baiser.webp" alt=""></div><figcaption>Klimt &amp; Mucha</figcaption></figure><figure><div><img loading="lazy" src="img/venus.webp" alt=""></div><figcaption>Renaissance italienne</figcaption></figure><figure><div><img loading="lazy" src="img/tournesols.webp" alt=""></div><figcaption>Van Gogh</figcaption></figure><figure><div><img loading="lazy" src="img/kandinsky.webp" alt=""></div><figcaption>Art abstrait</figcaption></figure><figure><div><img loading="lazy" src="img/voyageur.webp" alt=""></div><figcaption>Paysages romantiques</figcaption></figure><figure><div><img loading="lazy" src="img/soleil.webp" alt=""></div><figcaption>Impressionnistes</figcaption></figure><figure><div><img loading="lazy" src="img/chat.webp" alt=""></div><figcaption>Belle Époque</figcaption></figure><figure><div><img loading="lazy" src="img/ciel.webp" alt=""></div><figcaption>Cartes du ciel</figcaption></figure><figure><div><img loading="lazy" src="img/meduses.webp" alt=""></div><figcaption>Botanique &amp; nature</figcaption></figure><figure><div><img loading="lazy" src="img/vitruve.webp" alt=""></div><figcaption>Carnets de Léonard</figcaption></figure></div>
+</div></section>
+
+<section class="band"><div class="in">
+<div class="tete"><h2>L’écran de verrouillage aussi</h2><p>Compose ton mur ou pars d’un modèle tout prêt. L’appli dessine les cadres sur ton fond de verrouillage et les met à jour régulièrement.</p></div>
+<div class="modeles"><figure><img loading="lazy" src="img/modele-japon.webp" width="360" height="800" alt="Modèle Japon"><figcaption>Japon</figcaption></figure><figure><img loading="lazy" src="img/modele-cinema-retro.webp" width="360" height="800" alt="Modèle Cinéma rétro"><figcaption>Cinéma rétro</figcaption></figure><figure><img loading="lazy" src="img/modele-l-or-de-klimt.webp" width="360" height="800" alt="Modèle L’or de Klimt"><figcaption>L’or de Klimt</figcaption></figure><figure><img loading="lazy" src="img/modele-minimal-abstrait.webp" width="360" height="800" alt="Modèle Minimal"><figcaption>Minimal</figcaption></figure><figure><img loading="lazy" src="img/modele-cabinet-de-curiosites.webp" width="360" height="800" alt="Modèle Cabinet de curiosités"><figcaption>Cabinet de curiosités</figcaption></figure><figure><img loading="lazy" src="img/modele-nuit-etoilee.webp" width="360" height="800" alt="Modèle Nuit étoilée"><figcaption>Nuit étoilée</figcaption></figure></div>
+<p class="note">Aperçus des modèles. Le rendu varie un peu selon le téléphone.</p>
+</div></section>
+
+<section class="band jaune"><div class="in deux">
+<h2>Tes photos restent chez toi</h2>
+<p style="margin:0">Pas de compte, pas de publicité, pas de suivi. Tes photos, ton agenda et tes contacts ne quittent pas ton téléphone. <a href="confidentialite.html">Lire la politique de confidentialité</a></p>
+</div></section>
+</main>
+<footer><div class="in"><span>FrameWall, pour Android 8 et plus récent</span><a href="confidentialite.html">Politique de confidentialité</a><a href="https://github.com/macload/cadre-galerie-packs/blob/main/SOURCES.md">Sources des œuvres</a></div></footer>
+<script>
+{
+const tel=document.getElementById('tel'),bs=document.querySelectorAll('.choix button');
+bs.forEach(b=>b.onclick=()=>{tel.dataset.e=b.dataset.e;bs.forEach(x=>x.setAttribute('aria-pressed',x===b))});
+}
+</script>
+</body>
+</html>
