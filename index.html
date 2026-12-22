@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>FrameWall : ton écran devient une galerie</title>
-<meta name="description" content="Des widgets Android en forme de tableaux : tes photos, des œuvres d’art, l’heure, la météo ou ton agenda, encadrés sur ton écran d’accueil et de verrouillage.">
+<meta name="description" content="Des widgets Android en forme de tableaux : tes photos, des œuvres d’art, l’heure, la météo, ton agenda ou un compte à rebours, encadrés sur ton écran d’accueil et de verrouillage.">
 <meta name="theme-color" content="#40316f">
 <meta property="og:title" content="FrameWall : ton écran devient une galerie">
-<meta property="og:description" content="Des widgets Android en forme de tableaux : tes photos, des œuvres d’art, l’heure, la météo ou ton agenda, encadrés sur ton écran d’accueil et de verrouillage.">
+<meta property="og:description" content="Des widgets Android en forme de tableaux : tes photos, des œuvres d’art, l’heure, la météo, ton agenda ou un compte à rebours, encadrés sur ton écran d’accueil et de verrouillage.">
 <meta property="og:type" content="website">
 <link rel="icon" href="img/icone.png">
 <link rel="stylesheet" href="style.css">
@@ -15,13 +15,13 @@
 <body>
 <header><nav class="in" aria-label="Menu">
 <a class="logo" href="./"><img src="img/icone.png" alt="">FrameWall</a>
-<a href="./#cadres">Cadres</a><a href="./#espaces">Espaces</a><a href="./#oeuvres">Œuvres</a><a href="confidentialite.html">Confidentialité</a>
+<a href="./#cadres">Cadres</a><a href="./#formes">Formes</a><a href="./#espaces">Espaces</a><a href="./#oeuvres">Œuvres</a><a href="confidentialite.html">Confidentialité</a>
 </nav></header>
 <main>
 <section class="hero"><div class="in">
 <div class="txt">
 <h1>Ton écran devient une galerie</h1>
-<p>FrameWall accroche des cadres sur ton téléphone Android. Dedans : tes photos, des chefs-d’œuvre, l’heure, la météo ou ton agenda.</p>
+<p>FrameWall accroche des cadres sur ton téléphone Android. Dedans : tes photos, des chefs-d’œuvre, l’heure, la météo, ton agenda ou le nombre de jours avant les vacances.</p>
 <span class="bouton">Bientôt sur Google Play</span>
 <div class="choix"><span id="lab">Change d’espace, le mur change aussi :</span><div role="group" aria-labelledby="lab">
 <button type="button" data-e="maison" aria-pressed="true"><img src="img/espace-home.webp" alt="">Maison</button>
@@ -51,8 +51,29 @@
 </div></section>
 
 <section class="band" id="cadres"><div class="in">
-<div class="tete"><h2>Un cadre, et ce que tu veux dedans</h2><p>Bois, métal, laqué ou cartoon, avec ou sans passe-partout, rectangle, rond ou hexagone. Chaque case du cadre a son propre contenu.</p></div>
-<div class="contenu"><div><h3>Photos</h3><p>Les tiennes ou des œuvres d’art, recadrées, légendées, qui changent à ton rythme.</p></div><div><h3>Heure et date</h3><p>Avec la prochaine alarme si tu veux. Police, couleur et taille au choix.</p></div><div><h3>Météo</h3><p>Maintenant, les prochaines heures ou les prochains jours.</p></div><div><h3>Agenda</h3><p>Tes rendez-vous, dans une liste qui défile.</p></div><div><h3>Contacts</h3><p>Un portrait à toucher pour appeler ou écrire.</p></div><div><h3>Applis</h3><p>Une icône dans son cadre, même avec ton pack d’icônes.</p></div><div><h3>Texte</h3><p>Un mot, une citation, ou le nom de l’espace actif.</p></div><div><h3>Quatre widgets</h3><p>Multi format, triptyque, nid d’abeille et pêle-mêle.</p></div></div>
+<div class="tete"><h2>Un cadre, et ce que tu veux dedans</h2><p>Un cadre peut avoir plusieurs cases, et chaque case a son contenu. Tu choisis la police, les couleurs et le fond : uni, en dégradé ou en image.</p></div>
+<div class="cases">
+<figure><img loading="lazy" src="img/case-photo.webp" width="520" height="520" alt="Photo encadrée façon Polaroid, avec sa légende"><figcaption><h3>Photos</h3><p>Les tiennes ou des œuvres d’art, recadrées et légendées. Chaque photo a son rythme, et change aussi quand tu la touches si tu veux.</p></figcaption></figure>
+<figure><img loading="lazy" src="img/case-horloge.webp" width="520" height="520" alt="Horloge à aiguilles"><figcaption><h3>Horloge</h3><p>À aiguilles, à cartes ou en chiffres, avec la date et la prochaine alarme si tu veux.</p></figcaption></figure>
+<figure><img loading="lazy" src="img/case-meteo.webp" width="520" height="520" alt="Météo sur un ciel bleu nuageux"><figcaption><h3>Météo</h3><p>Un ciel qui suit le temps qu’il fait. Maintenant, dans les heures ou les jours qui viennent.</p></figcaption></figure>
+<figure><img loading="lazy" src="img/case-calendrier.webp" width="520" height="520" alt="Calendrier du mois"><figcaption><h3>Calendrier</h3><p>Le mois en entier, avec un point sur les jours où tu as un rendez-vous.</p></figcaption></figure>
+<figure><img loading="lazy" src="img/case-agenda.webp" width="520" height="520" alt="Liste de rendez-vous"><figcaption><h3>Agenda</h3><p>Tes prochains rendez-vous, dans une liste qui défile. Touches-en un pour l’ouvrir.</p></figcaption></figure>
+<figure><img loading="lazy" src="img/case-rebours.webp" width="520" height="520" alt="Compte à rebours avant des vacances au Japon"><figcaption><h3>Compte à rebours</h3><p>Anniversaires, vacances, Noël : ajoute tous tes événements, le cadre montre le prochain.</p></figcaption></figure>
+<figure><img loading="lazy" src="img/case-bouton.webp" width="520" height="520" alt="Bouton de la lampe, allumée"><figcaption><h3>Boutons</h3><p>Lampe, sonnerie, musique, ne pas déranger, à portée de doigt.</p></figcaption></figure>
+<figure><img loading="lazy" src="img/case-batterie.webp" width="520" height="520" alt="Batterie à 80 %"><figcaption><h3>Batterie</h3><p>Un anneau, une pile ou une case qui se remplit.</p></figcaption></figure>
+</div>
+<p class="note">Et aussi la date, un texte libre, un contact à appeler d’un geste, ou une appli avec son icône.</p>
+</div></section>
+
+<section class="band sombre" id="formes"><div class="in">
+<div class="tete"><h2>23 formes, et une par case si tu veux</h2><p>Du simple rectangle au nuage, en bois, en métal, laqué ou façon cartoon, avec ou sans passe-partout.</p></div>
+<div class="formes"><img loading="lazy" src="img/forme-heart.webp" width="360" height="360" alt="Cadre en forme de cœur"><img loading="lazy" src="img/forme-flower.webp" width="360" height="360" alt="Cadre en forme de fleur"><img loading="lazy" src="img/forme-arch.webp" width="360" height="360" alt="Cadre en forme de arche"><img loading="lazy" src="img/forme-hex.webp" width="360" height="360" alt="Cadre en forme de hexagone"><img loading="lazy" src="img/forme-star.webp" width="360" height="360" alt="Cadre en forme de étoile"><img loading="lazy" src="img/forme-badge.webp" width="360" height="360" alt="Cadre en forme de cachet"><img loading="lazy" src="img/forme-cloud.webp" width="360" height="360" alt="Cadre en forme de nuage"><img loading="lazy" src="img/forme-clover.webp" width="360" height="360" alt="Cadre en forme de trèfle"><img loading="lazy" src="img/forme-ticket.webp" width="360" height="360" alt="Cadre en forme de ticket"><img loading="lazy" src="img/forme-oval.webp" width="360" height="360" alt="Cadre en forme de ovale"></div>
+<div class="deux melange"><img loading="lazy" src="img/mixte.webp" width="1000" height="560" alt="Un cadre en bois avec cinq tableaux de Van Gogh, verticaux et horizontaux"><div><h3>Vertical et horizontal, ensemble</h3><p>Diptyque, triptyque, grille, nid d’abeille, pêle-mêle, ou un mélange de cases hautes et larges dans un seul cadre.</p></div></div>
+</div></section>
+
+<section class="band panneau"><div class="in deux">
+<div><h2>Un panneau de contrôle sur ton fond d’écran</h2><p>L’heure, la batterie et tes réglages les plus utiles, dans un seul widget. Chaque case se remplace.</p><p class="petit">La lampe, la sonnerie et la musique répondent tout de suite. Pour le Wi-Fi, le Bluetooth et les données mobiles, Android ne laisse pas une appli les changer : le bouton ouvre le bon réglage.</p></div>
+<img loading="lazy" src="img/panneau.webp" width="1100" height="550" alt="Panneau de contrôle : Wi-Fi, Bluetooth, heure, données mobiles, lampe et batterie">
 </div></section>
 
 <section class="band lilas" id="espaces"><div class="in deux">
@@ -70,14 +91,14 @@
 </div></section>
 
 <section class="band"><div class="in">
-<div class="tete"><h2>L’écran de verrouillage aussi</h2><p>Compose ton mur ou pars d’un modèle tout prêt. L’appli dessine les cadres sur ton fond de verrouillage et les met à jour régulièrement.</p></div>
+<div class="tete"><h2>L’écran de verrouillage aussi</h2><p>Compose ton mur ou pars d’un des dix modèles tout prêts. L’appli dessine les cadres sur ton fond de verrouillage et les met à jour régulièrement.</p></div>
 <div class="modeles"><figure><img loading="lazy" src="img/modele-japon.webp" width="360" height="800" alt="Modèle Japon"><figcaption>Japon</figcaption></figure><figure><img loading="lazy" src="img/modele-cinema-retro.webp" width="360" height="800" alt="Modèle Cinéma rétro"><figcaption>Cinéma rétro</figcaption></figure><figure><img loading="lazy" src="img/modele-l-or-de-klimt.webp" width="360" height="800" alt="Modèle L’or de Klimt"><figcaption>L’or de Klimt</figcaption></figure><figure><img loading="lazy" src="img/modele-minimal-abstrait.webp" width="360" height="800" alt="Modèle Minimal"><figcaption>Minimal</figcaption></figure><figure><img loading="lazy" src="img/modele-cabinet-de-curiosites.webp" width="360" height="800" alt="Modèle Cabinet de curiosités"><figcaption>Cabinet de curiosités</figcaption></figure><figure><img loading="lazy" src="img/modele-nuit-etoilee.webp" width="360" height="800" alt="Modèle Nuit étoilée"><figcaption>Nuit étoilée</figcaption></figure></div>
 <p class="note">Aperçus des modèles. Le rendu varie un peu selon le téléphone.</p>
 </div></section>
 
 <section class="band jaune"><div class="in deux">
 <h2>Tes photos restent chez toi</h2>
-<p style="margin:0">Pas de compte, pas de publicité, pas de suivi. Tes photos, ton agenda et tes contacts ne quittent pas ton téléphone. <a href="confidentialite.html">Lire la politique de confidentialité</a></p>
+<p style="margin:0">Pas de compte, pas de publicité, pas de suivi. Tes photos, ton agenda et tes contacts ne quittent pas ton téléphone. Tu peux tout sauvegarder dans un fichier, à garder où tu veux. <a href="confidentialite.html">Lire la politique de confidentialité</a></p>
 </div></section>
 </main>
 <footer><div class="in"><span>FrameWall, pour Android 8 et plus récent</span><a href="confidentialite.html">Politique de confidentialité</a><a href="https://github.com/macload/framewall-packs/blob/main/SOURCES.md">Sources des œuvres</a></div></footer>

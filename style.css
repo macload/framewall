@@ -58,8 +58,15 @@ nav .logo{display:flex;align-items:center;gap:12px;font-size:21px;font-weight:80
 
 .deux{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
 .tete{margin-bottom:36px}.tete p,.deux p{margin-top:16px;color:var(--doux)}
-.contenu{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 32px;border-top:3px solid var(--ink);padding-top:28px}
-.contenu p{font-size:16px;line-height:1.5;color:var(--doux);margin-top:5px}
+.cases{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:40px 32px}
+.cases figure{margin:0}.cases img{width:100%;height:auto}
+.cases h3{margin-top:14px}.cases p{font-size:16px;line-height:1.5;color:var(--doux);margin-top:5px}
+.formes{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:28px 34px}
+.formes img{width:100%;height:auto}
+.melange{margin-top:clamp(40px,6vw,72px)}.melange img{width:100%;height:auto}
+.melange h3{font-size:26px}.sombre .melange p{color:#e6dffa}
+.panneau{background:linear-gradient(120deg,#4d53c4,#2f8f9c 60%,#c4694a);color:#fff}
+.panneau .deux p{color:#fff}.panneau img{width:100%;height:auto}.deux .petit{font-size:16px}
 .lilas{background:var(--clair)}
 .quand{margin:0;padding:0;list-style:none}
 .quand li{padding:18px 0;border-bottom:2px solid #cfc3ec}
@@ -103,14 +110,14 @@ footer span{margin-right:auto}
 @media(max-width:900px){
  .hero .in,.deux{grid-template-columns:minmax(0,1fr)}
  .hero .txt{padding-bottom:0}
- .contenu{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .cases{grid-template-columns:repeat(2,minmax(0,1fr))}
  .modeles{grid-template-columns:repeat(3,minmax(0,1fr))}
  .mur{height:540px;max-width:560px;width:100%;margin:auto}
 }
 @media(max-width:560px){
- nav a:not(.logo){font-size:15px}nav .logo{width:100%}
+ nav{gap:6px 13px}nav a:not(.logo){font-size:14px}nav .logo{width:100%}
  .t1{left:-90px}.t2{right:-120px}
- .contenu{gap:22px 20px}
+ .cases{gap:28px 18px}.formes{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.formes img:last-child{display:none}
  .modeles{grid-template-columns:repeat(2,minmax(0,1fr))}
  .salon{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 18px}.salon img{height:150px}
  .choix div{gap:7px}.choix button{padding:6px 11px 6px 6px;gap:6px;font-size:15px}.choix button img{width:30px;height:30px}
