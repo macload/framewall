@@ -25,6 +25,7 @@ nav .logo{display:flex;align-items:center;gap:12px;font-size:21px;font-weight:80
 .hero{background:var(--mur);color:#fff;padding:clamp(24px,4vw,56px) max(5vw,18px) 0;overflow:hidden}
 .hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center}
 .hero p{font-size:19px;margin:20px 0 26px;color:#e6dffa}
+.hero p+p{margin-top:-12px}
 .hero .txt{padding-bottom:56px}
 .choix{margin-top:34px}
 .choix span{display:block;font-weight:600;margin-bottom:10px}
