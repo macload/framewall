@@ -124,3 +124,8 @@ footer span{margin-right:auto}
  .choix div{gap:7px}.choix button{padding:6px 11px 6px 6px;gap:6px;font-size:15px}.choix button img{width:30px;height:30px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.sources details{border-top:1px solid rgba(128,140,155,.35);padding:.9rem 0}
+.sources h1+p{margin-bottom:1.4rem}
+.sources summary{cursor:pointer;font-weight:600;font-size:1.1rem}
+.sources summary small,.sources li small{opacity:.75;font-weight:400}
+.sources li{margin:.6rem 0;overflow-wrap:anywhere}
