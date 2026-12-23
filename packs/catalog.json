@@ -1,0 +1,434 @@
+{
+ "version": 1,
+ "packs": [
+  {
+   "id": "hiver-noel",
+   "name": "Hiver & Noël",
+   "desc": "Chasseurs dans la neige, patineurs, sapin illuminé, Nativités : l'hiver de Bruegel à Munch, en passant par Monet et Hiroshige.",
+   "count": 39,
+   "size": 21890715,
+   "free": true,
+   "version": 1,
+   "cover": "hiver-noel/thumbs/01-chasseurs-dans-la-neige.jpg",
+   "index": "hiver-noel.json",
+   "kind": "art",
+   "cats": [
+    "Peinture",
+    "Nature"
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/hiver-noel-1.zip",
+   "zipBytes": 21903675,
+   "zipSha": "406fb91480d4d1658f4fcaeecd5855c765bafc24422e9066413c3bf8bd289daa"
+  },
+  {
+   "id": "impressionnistes",
+   "name": "Impressionnistes",
+   "desc": "Monet, Renoir, Degas, Pissarro, Cézanne, Morisot : jardins, régates, bals et lumière d'été.",
+   "count": 30,
+   "size": 17894179,
+   "free": true,
+   "version": 1,
+   "cover": "impressionnistes/thumbs/01-impression-soleil-levant.jpg",
+   "index": "impressionnistes.json",
+   "kind": "art",
+   "cats": [
+    "Peinture"
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/impressionnistes-1.zip",
+   "zipBytes": 17904657,
+   "zipSha": "5e7beb1f3772463c941f355815e9b6a61a85b4500ffd54515546a3a6f1aaabdb"
+  },
+  {
+   "id": "estampes-japonaises",
+   "name": "Estampes japonaises",
+   "desc": "Hokusai et Hiroshige : la Grande Vague, le Fuji rouge, Edo sous la neige et les cerisiers.",
+   "count": 25,
+   "size": 10655614,
+   "free": true,
+   "version": 1,
+   "cover": "estampes-japonaises/thumbs/01-la-grande-vague-de-kanagawa.jpg",
+   "index": "estampes-japonaises.json",
+   "kind": "art",
+   "cats": [
+    "Estampes",
+    "Nature"
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/estampes-japonaises-1.zip",
+   "zipBytes": 10665618,
+   "zipSha": "575ed3d13035c464c818da9c407eeb2941ff0f335c404c31ad2f2dd23228e63f"
+  },
+  {
+   "id": "botanique",
+   "name": "Botanique & nature",
+   "desc": "Les roses de Redouté et les planches d'Ernst Haeckel : orchidées, fougères, méduses, colibris.",
+   "count": 23,
+   "size": 9668969,
+   "free": true,
+   "version": 1,
+   "cover": "botanique/thumbs/01-rose-de-provence.jpg",
+   "index": "botanique.json",
+   "kind": "art",
+   "cats": [
+    "Nature",
+    "Dessin"
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/botanique-1.zip",
+   "zipBytes": 9675785,
+   "zipSha": "84099a3c2177ca9e25171a74acddb2dfd032d1a505602796dedb71794b42be30"
+  },
+  {
+   "id": "leonard-peintre",
+   "name": "Léonard de Vinci",
+   "desc": "La Joconde, La Cène, La Dame à l'hermine, La Vierge aux rochers : les tableaux du maître de la Renaissance.",
+   "count": 17,
+   "size": 8072129,
+   "free": true,
+   "version": 1,
+   "cover": "leonard-peintre/thumbs/01-la-joconde.jpg",
+   "index": "leonard-peintre.json",
+   "kind": "art",
+   "cats": [
+    "Peinture"
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/leonard-peintre-1.zip",
+   "zipBytes": 8077853,
+   "zipSha": "9a9a4d277c9a997b1528e39b6b387f73df2aad8679692966b3295a0e248cddba"
+  },
+  {
+   "id": "carnets-de-leonard",
+   "name": "Carnets de Léonard",
+   "desc": "Les inventions et les études de Léonard : machine volante, vis aérienne, arbalète géante, homme de Vitruve, anatomie, dragons, déluges.",
+   "count": 23,
+   "size": 11525769,
+   "free": true,
+   "version": 1,
+   "cover": "carnets-de-leonard/thumbs/01-homme-de-vitruve.jpg",
+   "index": "carnets-de-leonard.json",
+   "kind": "art",
+   "cats": [
+    "Dessin"
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/carnets-de-leonard-1.zip",
+   "zipBytes": 11533485,
+   "zipSha": "e72d023a362d30af75551c4ec7ffd2e6fcabdda54b96534113f2f88682f302ff"
+  },
+  {
+   "id": "van-gogh",
+   "name": "Van Gogh",
+   "desc": "La Nuit étoilée, Les Tournesols, La Chambre, Les Iris, les cyprès et les champs de blé de Provence.",
+   "count": 26,
+   "size": 19114432,
+   "free": true,
+   "version": 1,
+   "cover": "van-gogh/thumbs/01-la-nuit-etoilee.jpg",
+   "index": "van-gogh.json",
+   "kind": "art",
+   "cats": [
+    "Peinture"
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/van-gogh-1.zip",
+   "zipBytes": 19122334,
+   "zipSha": "725b8c828bbf21e070fc8bd3298e202d284a9aa2090ed17114dba082a4b1a06f"
+  },
+  {
+   "id": "art-nouveau",
+   "name": "Klimt & Mucha",
+   "desc": "Le Baiser, l'or de Klimt et ses jardins, les affiches et les femmes-fleurs de Mucha : l'Art nouveau à Vienne et à Paris.",
+   "count": 30,
+   "size": 20136497,
+   "free": true,
+   "version": 1,
+   "cover": "art-nouveau/thumbs/01-le-baiser.jpg",
+   "index": "art-nouveau.json",
+   "kind": "art",
+   "cats": [
+    "Peinture",
+    "Affiches"
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/art-nouveau-1.zip",
+   "zipBytes": 20145739,
+   "zipSha": "764bc4d60fa063ea612578974916258256fed300a59e76aff33d571adc4f5f87"
+  },
+  {
+   "id": "maitres-hollandais",
+   "name": "Maîtres hollandais",
+   "desc": "La Jeune Fille à la perle, La Laitière, La Ronde de nuit : Vermeer, Rembrandt et Frans Hals, la lumière du Siècle d'or.",
+   "count": 24,
+   "size": 11847074,
+   "free": true,
+   "version": 1,
+   "cover": "maitres-hollandais/thumbs/01-la-jeune-fille-a-la-perle.jpg",
+   "index": "maitres-hollandais.json",
+   "kind": "art",
+   "cats": [
+    "Peinture"
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/maitres-hollandais-1.zip",
+   "zipBytes": 11855592,
+   "zipSha": "dcc63f9f3514c64fb0c1c6d78a3684537c36b0207cf5b7a337c5cfb4036e6d80"
+  },
+  {
+   "id": "sculptures-antiques",
+   "name": "Sculptures antiques",
+   "desc": "La Vénus de Milo, la Victoire de Samothrace, le Discobole, l'Aurige de Delphes, Néfertiti : marbres et bronzes de Grèce, de Rome et d'Égypte.",
+   "count": 33,
+   "size": 9978447,
+   "free": true,
+   "version": 1,
+   "cover": "sculptures-antiques/thumbs/01-athena-mattei.jpg",
+   "index": "sculptures-antiques.json",
+   "kind": "art",
+   "cats": [
+    "Sculpture"
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/sculptures-antiques-1.zip",
+   "zipBytes": 9990047,
+   "zipSha": "e999e6a28ffa75be0ead7843d873001243e0936464604fd17821eadd648bb464"
+  },
+  {
+   "id": "enluminures",
+   "name": "Enluminures",
+   "desc": "Les mois des Très Riches Heures, le Livre de Kells, dragons et phénix des bestiaires, chevaliers et marchands : les plus belles pages du Moyen Âge.",
+   "count": 29,
+   "size": 14512692,
+   "free": true,
+   "version": 1,
+   "cover": "enluminures/thumbs/04-mai-la-cavalcade.jpg",
+   "index": "enluminures.json",
+   "kind": "art",
+   "cats": [
+    "Moyen Âge",
+    "Peinture"
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/enluminures-1.zip",
+   "zipBytes": 14524318,
+   "zipSha": "6456c5c24a7b4b2b7767493efff4a1cac2cb759c9c74539446434a5054d47009"
+  },
+  {
+   "id": "renaissance-italienne",
+   "name": "Renaissance italienne",
+   "desc": "La Naissance de Vénus, Le Printemps, la Madone Sixtine, La Création d'Adam : Botticelli, Raphaël et Michel-Ange.",
+   "count": 24,
+   "size": 11489958,
+   "free": true,
+   "version": 1,
+   "cover": "renaissance-italienne/thumbs/01-la-naissance-de-venus.jpg",
+   "index": "renaissance-italienne.json",
+   "kind": "art",
+   "cats": [
+    "Peinture"
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/renaissance-italienne-1.zip",
+   "zipBytes": 11498672,
+   "zipSha": "55ed5d6dd63dcc08f24b22d79209fb69e88062de346b6ea242c948a9ca297517"
+  },
+  {
+   "id": "paysages-romantiques",
+   "name": "Paysages romantiques",
+   "desc": "Mers de brume, tempêtes et campagnes anglaises : Caspar David Friedrich, William Turner et John Constable.",
+   "count": 26,
+   "size": 10946855,
+   "free": true,
+   "version": 1,
+   "cover": "paysages-romantiques/thumbs/01-le-voyageur-contemplant-une-mer-de-nuage.jpg",
+   "index": "paysages-romantiques.json",
+   "kind": "art",
+   "cats": [
+    "Peinture",
+    "Nature"
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/paysages-romantiques-1.zip",
+   "zipBytes": 10956429,
+   "zipSha": "97f937007075f315dbc12ecbe896c4f1063a8345a5ae90e6310146ac0d765be7"
+  },
+  {
+   "id": "belle-epoque",
+   "name": "Affiches de la Belle Époque",
+   "desc": "Le Moulin-Rouge, le Chat noir, les cabarets de Montmartre : Toulouse-Lautrec, Steinlen et Chéret.",
+   "count": 18,
+   "size": 8443715,
+   "free": true,
+   "version": 1,
+   "cover": "belle-epoque/thumbs/01-moulin-rouge-la-goulue.jpg",
+   "index": "belle-epoque.json",
+   "kind": "art",
+   "cats": [
+    "Affiches"
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/belle-epoque-1.zip",
+   "zipBytes": 8449725,
+   "zipSha": "775daad5f2255a0c0563eef4fb537b622801336b75694c01a47e2e25c4397252"
+  },
+  {
+   "id": "art-abstrait",
+   "name": "Art abstrait",
+   "desc": "Carrés de Malevitch, compositions de Mondrian, couleurs de Kandinsky : les débuts de l'abstraction (avant 1931).",
+   "count": 28,
+   "size": 11251967,
+   "free": true,
+   "version": 1,
+   "cover": "art-abstrait/thumbs/13-composition-vii.jpg",
+   "index": "art-abstrait.json",
+   "kind": "art",
+   "cats": [
+    "Peinture"
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/art-abstrait-1.zip",
+   "zipBytes": 11260709,
+   "zipSha": "2bb3595be2561d5ebaa49a712e2d8b22bdb729e770949a75376d3a3ff8b946f8"
+  },
+  {
+   "id": "hokusai-manga",
+   "name": "Hokusai Manga",
+   "desc": "Les carnets de croquis de Hokusai (1814) : lutteurs, archers, tigres, fantômes et scènes de la vie au Japon.",
+   "count": 21,
+   "size": 10232916,
+   "free": true,
+   "version": 1,
+   "cover": "hokusai-manga/thumbs/01-les-archers.jpg",
+   "index": "hokusai-manga.json",
+   "kind": "art",
+   "cats": [
+    "Dessin",
+    "Estampes"
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/hokusai-manga-1.zip",
+   "zipBytes": 10239408,
+   "zipSha": "e5afd694b9b6ba90972512a2191e49098d2601ac0f3fdd069cb9dd099e7e8d43"
+  },
+  {
+   "id": "cartes-du-ciel",
+   "name": "Cartes du ciel",
+   "desc": "L'atlas céleste d'Andreas Cellarius (1660) : constellations, systèmes de Copernic et de Ptolémée, phases de la Lune.",
+   "count": 16,
+   "size": 14275478,
+   "free": true,
+   "version": 1,
+   "cover": "cartes-du-ciel/thumbs/09-les-constellations-du-nord.jpg",
+   "index": "cartes-du-ciel.json",
+   "kind": "art",
+   "cats": [
+    "Dessin"
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/cartes-du-ciel-1.zip",
+   "zipBytes": 14281160,
+   "zipSha": "1a9ee1094c6d2bb7532a15f0f99a8670d377757e2a471df1d2f322391e8e94de"
+  },
+  {
+   "id": "esprit-anime",
+   "name": "Esprit anime",
+   "desc": "Ruelles sous la pluie, konbini la nuit, trains au couchant, cerisiers : des décors à l'ambiance des dessins animés japonais, sans personnage.",
+   "count": 12,
+   "size": 5770590,
+   "free": true,
+   "version": 1,
+   "cover": "esprit-anime/thumbs/01-ruelle-sous-la-pluie.jpg",
+   "index": "esprit-anime.json",
+   "kind": "art",
+   "ai": true,
+   "cats": [
+    "Illustration"
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/esprit-anime-1.zip",
+   "zipBytes": 6157156,
+   "zipSha": "dd26d9e50f9ebd224e9f2c7fdf49e0b22ba17bed4a087ca5d398f584c91db179"
+  },
+  {
+   "id": "affiches-de-films",
+   "name": "Affiches de films imaginaires",
+   "desc": "Film noir, western, monstre géant, SF des années 50, giallo, space opera… Des affiches rétro de films qui n'existent pas.",
+   "count": 10,
+   "size": 6151056,
+   "free": true,
+   "version": 1,
+   "cover": "affiches-de-films/thumbs/01-minuit-sur-le-quai.jpg",
+   "index": "affiches-de-films.json",
+   "kind": "art",
+   "ai": true,
+   "cats": [
+    "Affiches",
+    "Illustration"
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/affiches-de-films-1.zip",
+   "zipBytes": 6584498,
+   "zipSha": "3a7676ec40a2dfac79979741fbb1dc2efd7065d20fc7fc6b2cff9b211c2ce56d"
+  },
+  {
+   "id": "grand-prix",
+   "name": "Grand Prix",
+   "desc": "Départs sous la pluie, stands de nuit, corniches ensoleillées : la course automobile des années 50 à aujourd'hui, avec des monoplaces inventées.",
+   "count": 10,
+   "size": 5577995,
+   "free": true,
+   "version": 1,
+   "cover": "grand-prix/thumbs/01-depart-sous-la-pluie.jpg",
+   "index": "grand-prix.json",
+   "kind": "art",
+   "ai": true,
+   "cats": [
+    "Illustration"
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/grand-prix-1.zip",
+   "zipBytes": 5581149,
+   "zipSha": "d7da982c43c0033b0830a9c2c065395ad5d8ce63ceccfa171a98767e645393b5"
+  },
+  {
+   "id": "murs",
+   "kind": "walls",
+   "name": "Murs",
+   "desc": "Des murs de galerie pour l'accueil et le verrouillage : enduits, brique, lambris, moulures, bois, stand de course, vieux garage.",
+   "count": 15,
+   "size": 3846147,
+   "free": true,
+   "version": 3,
+   "cover": "murs/thumbs/01-mur-blanc-au-soleil.jpg",
+   "index": "murs.json",
+   "ai": true,
+   "cats": [
+    "Réaliste"
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/murs-3.zip",
+   "zipBytes": 3850127,
+   "zipSha": "35a93d93dba4e734697a8f5cfba0a8dc88e206bc7c463b35fc27bcba4c3398f6"
+  },
+  {
+   "id": "murs-cartoon",
+   "kind": "walls",
+   "name": "Murs cartoon",
+   "desc": "Des murs dessinés en aplats, avec contours et lumière de fenêtre : à marier avec la matière et le relief « Cartoon » des cadres.",
+   "count": 6,
+   "size": 918422,
+   "free": true,
+   "version": 1,
+   "cover": "murs-cartoon/thumbs/03-jaune-pop.jpg",
+   "index": "murs-cartoon.json",
+   "ai": true,
+   "cats": [
+    "Dessiné"
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/murs-cartoon-1.zip",
+   "zipBytes": 920076,
+   "zipSha": "ea838eb107db01d9605c5e6201470015ede33cd02cc6cfa89bc9f2d011a9d39a"
+  },
+  {
+   "id": "surfaces",
+   "kind": "walls",
+   "name": "Liège, ardoise & frigo",
+   "desc": "Des surfaces où l'on épingle ses souvenirs : liège clair ou sombre, tableau noir, porte de frigo rétro. Parfait avec les cadres Polaroid.",
+   "count": 4,
+   "size": 2231316,
+   "free": true,
+   "version": 1,
+   "cover": "surfaces/thumbs/01-liege.jpg",
+   "index": "surfaces.json",
+   "ai": true,
+   "cats": [
+    "Réaliste"
+   ],
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/surfaces-1.zip",
+   "zipBytes": 2232410,
+   "zipSha": "d322d1bf37ec29a1f911dbf9b7fb9a9ce6ddca1451e175a49c687efa5309d21c"
+  }
+ ],
+ "base": "https://raw.githubusercontent.com/macload/framewall-packs/main/"
+}
