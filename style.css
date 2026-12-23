@@ -55,6 +55,8 @@ nav .logo{display:flex;align-items:center;gap:12px;font-size:21px;font-weight:80
 .info li{list-style:none;border-left:4px solid #3c7dc4;padding-left:9px;margin-top:8px}
 .info ul{margin:0;padding:0}.info li:nth-child(2){border-color:#d9793a}
 .heure{color:#fff;text-align:center;font-size:62px;font-weight:300;line-height:1}
+.heure.encre{color:#243140}
+.travail .heure{text-shadow:0 1px 6px #0004}
 .heure small{display:block;font-size:16px;font-weight:500;margin-top:8px}
 
 .deux{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
