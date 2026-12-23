@@ -76,6 +76,11 @@ nav .logo{display:flex;align-items:center;gap:12px;font-size:21px;font-weight:80
 .melange h3{font-size:26px}.sombre .melange p{color:#dbe4ee}
 .panneau{background:linear-gradient(120deg,#3f6796,#2f8f9c 60%,#c4694a);color:#fff}
 .panneau .deux p{color:#fff}.panneau img{width:100%;height:auto}.deux .petit{font-size:16px}
+.arcs-deux{grid-template-columns:minmax(0,4fr) minmax(0,6fr)}
+.paire{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.paire figure{margin:0}
+.paire div{border:8px solid #131b25;border-radius:34px;background-size:cover;background-position:center bottom;padding:26% 12px 14px;overflow:hidden}
+.paire img{display:block;width:100%;height:auto}
+.paire figcaption{text-align:center;font-weight:600;margin-top:12px}
 .lilas{background:var(--clair)}
 .quand{margin:0;padding:0;list-style:none}
 .quand li{padding:18px 0;border-bottom:2px solid #c1ccd9}
