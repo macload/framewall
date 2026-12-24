@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FrameWall: your screen becomes a gallery</title>
+<meta name="description" content="Android widgets shaped like framed pictures: your photos, works of art, the time, the weather, your agenda or a countdown, framed on your home and lock screens.">
+<meta name="theme-color" content="#34465a">
+<meta property="og:title" content="FrameWall: your screen becomes a gallery">
+<meta property="og:description" content="Android widgets shaped like framed pictures: your photos, works of art, the time, the weather, your agenda or a countdown, framed on your home and lock screens.">
+<meta property="og:type" content="website">
+<link rel="alternate" hreflang="en" href="https://macload.github.io/framewall/en/"><link rel="alternate" hreflang="en" href="https://macload.github.io/framewall/">
+
+<link rel="icon" href="../img/icone.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header><nav class="in" aria-label="Menu">
+<a class="logo" href="./"><img src="../img/icone.png" alt="">FrameWall</a>
+<a href="./#cadres">Frames</a><a href="./#formes">Shapes</a><a href="./#espaces">Spaces</a><a href="./#oeuvres">Art</a><a href="privacy.html">Privacy</a><a data-langue href="../?fr" lang="fr" hreflang="fr">Français</a>
+</nav></header>
+<main>
+<section class="hero"><div class="in">
+<div class="txt">
+<h1>Your screen becomes a gallery</h1>
+<p>FrameWall hangs frames on your Android phone’s home screen and lock screen. Inside: your photos, masterpieces, the weather, your agenda or the number of days until your holidays.</p>
+<p>And your screens live on their own: images change at your pace, weather and events stay up to date, even on the lock screen.</p>
+<span class="bouton">Coming soon to Google Play</span>
+<div class="choix"><span id="lab">Switch spaces: your widgets, wallpaper and lock screen change too.</span><div role="group" aria-labelledby="lab">
+<button type="button" data-e="maison" aria-pressed="true"><img src="../img/espace-home.webp" alt="">Home</button>
+<button type="button" data-e="travail" aria-pressed="false"><img src="../img/espace-work.webp" alt="">Work</button>
+<button type="button" data-e="soir" aria-pressed="false"><img src="../img/espace-night.webp" alt="">Evening</button>
+</div></div>
+</div>
+<div class="mur">
+<div class="toile t1"><img src="../img/perle.webp" alt="Girl with a Pearl Earring, Vermeer"></div>
+<div class="toile t2"><img src="../img/soleil.webp" alt="Impression, Sunrise, Monet"></div>
+<div class="tel" id="tel" data-e="maison" role="img" aria-label="Example of a lock screen with FrameWall frames below the phone’s clock">
+<div class="ecran maison" style="background-image:url(../img/mur-blanc.webp)">
+<div class="heure encre">7:45<small>Monday, October 12</small></div>
+<div class="cadre" style="height:158px"><div><img src="../img/balancoire.webp" alt=""><img src="../img/ombrelle.webp" alt=""><img src="../img/soeurs.webp" alt=""></div></div>
+<div class="ruche"><div><span class="hexa"><i><img src="../img/canotiers.webp" alt=""></i></span><span class="hexa"><i><img src="../img/ballet.webp" alt=""></i></span></div><div><span class="hexa"><i><img src="../img/fenaison.webp" alt=""></i></span><span class="hexa"><i><img src="../img/berceau.webp" alt=""></i></span><span class="hexa"><i><img src="../img/regates.webp" alt=""></i></span></div><div><span class="hexa"><i><img src="../img/ete.webp" alt=""></i></span><span class="hexa"><i><img src="../img/jardin.webp" alt=""></i></span></div></div>
+</div>
+<div class="ecran travail" style="background-image:url(../img/mur-sauge.webp)">
+<div class="heure">10:09<small>Monday, October 12</small></div>
+<img class="nu" src="img/meteo-large.webp" alt="">
+<div class="info nuit"><b>Monday, October 12</b><ul><li>Team meeting<br>9:30 to 10:30</li><li>Lunch with Camille<br>12:30</li></ul></div>
+<div class="arches"><span><i><img src="../img/averse.webp" alt=""></i></span><span><i><img src="../img/vague.webp" alt=""></i></span><span><i><img src="../img/pont.webp" alt=""></i></span></div>
+</div>
+<div class="ecran soir" style="background-image:url(../img/mur-nuit.webp)">
+<div class="heure">21:40<small>Monday, October 12</small></div>
+<div class="cadre dore" style="height:206px"><div><img src="../img/nuit.webp" alt=""></div></div>
+<div class="cadre dore" style="height:188px"><div><img src="../img/cafe.webp" alt=""><img src="../img/baiser.webp" alt=""></div></div>
+</div>
+</div></div>
+</div></section>
+
+<section class="band" id="cadres"><div class="in">
+<div class="tete"><h2>One frame, and whatever you like inside</h2><p>A frame can have several tiles, each with its own content. You choose the font, colors and background: plain, gradient or image.</p></div>
+<div class="cases">
+<figure><img loading="lazy" src="img/case-photo.webp" width="520" height="520" alt="Photo framed Polaroid-style, with its caption"><figcaption><h3>Photos</h3><p>Yours or works of art, cropped and captioned. Each photo has its own pace, and can also change when you tap it.</p></figcaption></figure>
+<figure><img loading="lazy" src="img/case-horloge.webp" width="520" height="520" alt="Clock with hands"><figcaption><h3>Clock</h3><p>With hands, flip cards or digits, plus the date and next alarm if you like.</p></figcaption></figure>
+<figure><img loading="lazy" src="img/case-meteo.webp" width="520" height="520" alt="Weather on a cloudy blue sky"><figcaption><h3>Weather</h3><p>A sky that follows the weather. Right now, in the coming hours or the coming days.</p></figcaption></figure>
+<figure><img loading="lazy" src="img/case-calendrier.webp" width="520" height="520" alt="Monthly calendar"><figcaption><h3>Calendar</h3><p>The whole month, with a dot on the days when you have something planned.</p></figcaption></figure>
+<figure><img loading="lazy" src="img/case-agenda.webp" width="520" height="520" alt="List of events"><figcaption><h3>Agenda</h3><p>Your upcoming events, in a scrolling list. Tap one to open it.</p></figcaption></figure>
+<figure><img loading="lazy" src="img/case-rebours.webp" width="520" height="520" alt="Countdown to a trip to Japan"><figcaption><h3>Countdown</h3><p>Birthdays, holidays, Christmas: add all your events, the frame shows the next one.</p></figcaption></figure>
+<figure><img loading="lazy" src="img/case-bouton.webp" width="520" height="520" alt="Flashlight button, turned on"><figcaption><h3>Buttons</h3><p>Flashlight, ringer, music, do not disturb, at your fingertips.</p></figcaption></figure>
+<figure><img loading="lazy" src="img/case-batterie.webp" width="520" height="520" alt="Battery at 80%"><figcaption><h3>Battery</h3><p>A ring, a battery or a tile that fills up.</p></figcaption></figure>
+<figure><img loading="lazy" src="img/case-applis.webp" width="520" height="520" alt="Four apps with their icons and names"><figcaption><h3>Apps</h3><p>Your favorite apps, with their original icon, an icon pack or one of your photos.</p></figcaption></figure>
+<figure><img loading="lazy" src="img/case-texte.webp" width="520" height="520" alt="Handwritten note on a sunset background"><figcaption><h3>Text</h3><p>A note, a quote or the name of the current space, in the font you like.</p></figcaption></figure>
+<figure><img loading="lazy" src="img/case-contact.webp" width="520" height="520" alt="Contact with photo and first name"><figcaption><h3>Contact</h3><p>Call someone close, or send them a text or WhatsApp message, by tapping their photo.</p></figcaption></figure>
+<figure><img loading="lazy" src="img/case-date.webp" width="520" height="520" alt="Today’s date in large type"><figcaption><h3>Date</h3><p>The day in large type or on a single line, written the way you like.</p></figcaption></figure>
+</div>
+</div></section>
+
+<section class="band sombre" id="formes"><div class="in">
+<div class="tete"><h2>23 shapes, one per tile if you like</h2><p>From a simple rectangle to a cloud, in wood, metal, gloss or cartoon style, with or without a mat.</p></div>
+<div class="formes"><img loading="lazy" src="../img/forme-heart.webp" width="360" height="360" alt="Heart-shaped frame"><img loading="lazy" src="../img/forme-flower.webp" width="360" height="360" alt="Flower-shaped frame"><img loading="lazy" src="../img/forme-arch.webp" width="360" height="360" alt="Arch-shaped frame"><img loading="lazy" src="../img/forme-hex.webp" width="360" height="360" alt="Hexagonal frame"><img loading="lazy" src="../img/forme-star.webp" width="360" height="360" alt="Star-shaped frame"><img loading="lazy" src="../img/forme-badge.webp" width="360" height="360" alt="Seal-shaped frame"><img loading="lazy" src="../img/forme-cloud.webp" width="360" height="360" alt="Cloud-shaped frame"><img loading="lazy" src="../img/forme-clover.webp" width="360" height="360" alt="Clover-shaped frame"><img loading="lazy" src="../img/forme-ticket.webp" width="360" height="360" alt="Ticket-shaped frame"><img loading="lazy" src="../img/forme-oval.webp" width="360" height="360" alt="Oval frame"></div>
+<div class="deux melange"><img loading="lazy" src="../img/mixte.webp" width="1000" height="560" alt="A wooden frame with five Van Gogh paintings, portrait and landscape"><div><h3>Portrait and landscape, together</h3><p>Diptych, triptych, grid, honeycomb, collage, or a mix of tall and wide tiles in a single frame.</p></div></div>
+</div></section>
+
+<section class="band panneau"><div class="in deux">
+<div><h2>A control panel on your wallpaper</h2><p>The time, the battery and your most useful settings, in a single widget. Every tile can be swapped.</p><p class="petit">The flashlight, ringer and music respond right away. Android doesn’t let apps change Wi-Fi, Bluetooth or mobile data: the button opens the right setting.</p></div>
+<img loading="lazy" src="img/panneau.webp" width="1100" height="550" alt="Control panel: Wi-Fi, Bluetooth, time, mobile data, flashlight and battery">
+</div></section>
+
+<section class="band" id="arcs"><div class="in deux arcs-deux">
+<div><h2>Your apps within thumb’s reach</h2><p>Lay out your apps in a quarter circle, half circle or circle, to suit your hand. Add someone to call with one tap, the flashlight and, if you like, notification badges.</p><p>And the arc changes with your space: your music and photos at home, your tools at work, in the same spot.</p></div>
+<div class="paire">
+<figure><div style="background-image:url(../img/mur-blanc.webp)"><img loading="lazy" src="../img/arc-maison.webp" width="640" height="640" alt="Quarter circle for home: photos, music, favorites, a contact and the flashlight"></div><figcaption>At home</figcaption></figure>
+<figure><div style="background-image:url(../img/mur-sauge.webp)"><img loading="lazy" src="../img/arc-travail.webp" width="640" height="640" alt="The same quarter circle at work: calendar, notes, tasks, search"></div><figcaption>At work</figcaption></figure>
+</div>
+</div></section>
+
+<section class="band lilas" id="espaces"><div class="in deux">
+<div><h2>A screen for every moment</h2><p>Create spaces: Home, Work, Holidays… Each has its own wallpaper, its own lock screen and, if you like, its own widgets. Switch spaces and everything follows.</p></div>
+<ul class="quand">
+<li><h3>At certain times</h3><p>Work on weekdays from 9 to 6, home the rest of the time.</p></li>
+<li><h3>With one tap</h3><p>By tapping a frame, or long-pressing the app icon.</p></li>
+<li><h3>With your automations</h3><p>Tasker and MacroDroid can switch spaces based on Wi-Fi, location or your car.</p></li>
+</ul>
+</div></section>
+
+<section class="band sombre" id="oeuvres"><div class="in">
+<div class="tete"><h2>More than 500 works of art to hang</h2><p>Twenty packs of public domain art, to download in the app. Plus AI-generated images and walls, always labeled as such.</p></div>
+<div class="salon"><figure><div><img loading="lazy" src="../img/neige.webp" alt=""></div><figcaption>Winter &amp; Christmas</figcaption></figure><figure><div><img loading="lazy" src="../img/flamant.webp" alt=""></div><figcaption>Audubon’s birds</figcaption></figure><figure><div><img loading="lazy" src="../img/perle.webp" alt=""></div><figcaption>Dutch masters</figcaption></figure><figure><div><img loading="lazy" src="../img/vague.webp" alt=""></div><figcaption>Japanese prints</figcaption></figure><figure><div><img loading="lazy" src="../img/baiser.webp" alt=""></div><figcaption>Klimt &amp; Mucha</figcaption></figure><figure><div><img loading="lazy" src="../img/venus.webp" alt=""></div><figcaption>Italian Renaissance</figcaption></figure><figure><div><img loading="lazy" src="../img/tournesols.webp" alt=""></div><figcaption>Van Gogh</figcaption></figure><figure><div><img loading="lazy" src="../img/kandinsky.webp" alt=""></div><figcaption>Abstract art</figcaption></figure><figure><div><img loading="lazy" src="../img/minou.webp" alt=""></div><figcaption>Cats, dogs &amp; company</figcaption></figure><figure><div><img loading="lazy" src="../img/voyageur.webp" alt=""></div><figcaption>Romantic landscapes</figcaption></figure><figure><div><img loading="lazy" src="../img/soleil.webp" alt=""></div><figcaption>Impressionists</figcaption></figure><figure><div><img loading="lazy" src="../img/chat.webp" alt=""></div><figcaption>Belle Époque</figcaption></figure><figure><div><img loading="lazy" src="../img/athena.webp" alt=""></div><figcaption>Ancient sculpture</figcaption></figure><figure><div><img loading="lazy" src="../img/meduses.webp" alt=""></div><figcaption>Botany &amp; nature</figcaption></figure><figure><div><img loading="lazy" src="../img/morris.webp" alt=""></div><figcaption>William Morris</figcaption></figure><figure><div><img loading="lazy" src="../img/enluminure.webp" alt=""></div><figcaption>Illuminated manuscripts</figcaption></figure></div>
+</div></section>
+
+<section class="band"><div class="in">
+<div class="tete"><h2>The lock screen too</h2><p>Compose your screen or start from one of sixteen ready-made templates. The app draws the frames on your lock screen background, then keeps it alive by itself: new images at the pace you choose, up-to-date weather, events and countdown.</p></div>
+<div class="modeles"><figure><img loading="lazy" src="../img/modele-noel.webp" width="360" height="800" alt="Christmas template, with the number of days until December 25"><figcaption>Christmas</figcaption></figure><figure><img loading="lazy" src="../img/modele-japon.webp" width="360" height="800" alt="Japan template"><figcaption>Japan</figcaption></figure><figure><img loading="lazy" src="../img/modele-musee-antique.webp" width="360" height="800" alt="Museum of antiquities template"><figcaption>Museum of antiquities</figcaption></figure><figure><img loading="lazy" src="../img/modele-voliere.webp" width="360" height="800" alt="Aviary template"><figcaption>Aviary</figcaption></figure><figure><img loading="lazy" src="../img/modele-jardin-anglais.webp" width="360" height="800" alt="English garden template"><figcaption>English garden</figcaption></figure><figure><img loading="lazy" src="../img/modele-menagerie.webp" width="360" height="800" alt="The Menagerie template"><figcaption>The Menagerie</figcaption></figure></div>
+<p class="note">Template previews. The result varies slightly from phone to phone.</p>
+</div></section>
+
+<section class="band jaune"><div class="in deux">
+<h2>Your photos stay with you</h2>
+<p style="margin:0">No account, no ads, no tracking. Your photos, calendar and contacts never leave your phone. You can back everything up to a file and keep it wherever you like. <a href="privacy.html">Read the privacy policy</a></p>
+</div></section>
+</main>
+<footer><div class="in"><span>FrameWall, for Android 8 and later</span><a href="privacy.html">Privacy policy</a><a href="sources.html">Art sources</a></div></footer>
+<script>
+{
+const tel=document.getElementById('tel'),bs=document.querySelectorAll('.choix button');
+bs.forEach(b=>b.onclick=()=>{tel.dataset.e=b.dataset.e;bs.forEach(x=>x.setAttribute('aria-pressed',x===b))});
+}
+</script>
+</body>
+</html>
